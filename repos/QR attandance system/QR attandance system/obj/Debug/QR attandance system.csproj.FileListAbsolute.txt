@@ -1,0 +1,8 @@
+C:\Users\kambo\source\repos\QR attandance system\QR attandance system\obj\Debug\QR attandance system.csproj.AssemblyReference.cache
+C:\Users\kambo\source\repos\QR attandance system\QR attandance system\obj\Debug\QR_attandance_system.Form1.resources
+C:\Users\kambo\source\repos\QR attandance system\QR attandance system\obj\Debug\QR_attandance_system.MainForm.resources
+C:\Users\kambo\source\repos\QR attandance system\QR attandance system\obj\Debug\QR_attandance_system.Properties.Resources.resources
+C:\Users\kambo\source\repos\QR attandance system\QR attandance system\obj\Debug\QR_attandance_system.ScanQRcode.resources
+C:\Users\kambo\source\repos\QR attandance system\QR attandance system\obj\Debug\QR_attandance_system.StudentRegistration.resources
+C:\Users\kambo\source\repos\QR attandance system\QR attandance system\obj\Debug\QR attandance system.csproj.GenerateResource.cache
+C:\Users\kambo\source\repos\QR attandance system\QR attandance system\obj\Debug\QR attandance system.csproj.CoreCompileInputs.cache
